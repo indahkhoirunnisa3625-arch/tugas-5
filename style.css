@@ -1,0 +1,479 @@
+/* Custom Global Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #E2F0D9;
+}
+
+.font-display {
+    font-family: 'Playfair Display', serif;
+}
+
+
+.logo-dot {
+    width: 24px;   /* Sesuaikan ukuran */
+    height: 24px;  /* Sesuaikan ukuran */
+    display: inline-block;
+    border-radius: 50%; /* Tetap bulat */
+    
+    /* GANTI ORANGE MENJADI GAMBAR DI SINI */
+    background-image: url('asset/logo\ 1.jfif'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+/* Hero Plate Styles */
+.main-plate {
+    /* Gunakan ukuran max-width agar dia mengecil di layar HP */
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1; /* Pastikan piring selalu bulat sempurna */
+    object-fit: cover;
+    border-radius: 9999px;
+    border: 10px solid rgba(255, 255, 255, 0.4);
+    /* Supaya piring tidak menempel ke pinggir layar */
+    width: 320px; 
+}
+
+@media (min-width: 768px) {
+    .main-plate {
+        width: 450px; /* Ukuran pas untuk laptop */
+    }
+}
+
+@media (min-width: 1280px) {
+    .main-plate {
+        width: 550px; /* Ukuran besar untuk monitor lebar */
+    }
+}
+
+/* Info Bar Container */
+/* Gabungkan menjadi satu agar tidak bentrok */
+.info-container {
+    background-color: #f8fbf4; /* Warna krem kehijauan yang konsisten */
+    
+    /* Padding: Atas-Bawah 2rem, Kiri-Kanan 3rem */
+    padding: 2rem 3rem; 
+    
+    /* Bentuk: Kapsul (Gunakan nilai besar di semua sisi agar estetik) */
+    border-radius: 60px; 
+    
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+
+    /* SOLUSI JARAK: Tambahkan margin agar tidak menempel dengan piring */
+    margin-top: 80px; 
+    margin-bottom: 40px;
+
+    /* Shadow halus agar terlihat melayang (floating) */
+    box-shadow: 0 15px 40px rgba(45, 64, 49, 0.05);
+    border: 1px solid rgba(74, 99, 78, 0.08);
+}
+
+/* Khusus untuk tampilan Mobile (HP) */
+@media (max-width: 768px) {
+    .info-container {
+        padding: 1.5rem;
+        border-radius: 30px;
+        margin-top: 40px;
+        justify-content: center; /* Teks jadi rata tengah di HP */
+    }
+}
+
+/* Tambahan agar teks angka/judul lebih tegas */
+.info-container h4 {
+    font-size: 1.1rem;
+}
+
+/* About Section Styles */
+#about-section {
+    background: transparent;
+}
+
+#about-img-container {
+    /* Memberikan efek lengkungan yang unik sesuai gambar */
+    border-top-right-radius: 120px;
+    border-bottom-left-radius: 120px;
+}
+
+#about-btn:hover {
+    letter-spacing: 1px;
+    box-shadow: 0 10px 20px rgba(22, 101, 52, 0.2);
+}
+
+
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    overflow-x: hidden;
+}
+
+/* Card Style */
+.food-card {
+    background: #f4f7f0;
+    border-radius: 2.5rem;
+    overflow: hidden;
+    transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: 1px solid rgba(74, 99, 78, 0.1);
+}
+
+.featured-border { border: 2px solid #4a634e; }
+
+.food-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 30px 60px -12px rgba(45, 64, 49, 0.15);
+}
+
+.food-image {
+    width: 100%; height: 240px;
+    object-fit: cover;
+    transition: transform 1s ease;
+}
+
+.food-card:hover .food-image { transform: scale(1.1); }
+
+.price-tag {
+    position: absolute; top: 1.2rem; right: 1.2rem;
+    background: #4a634e; color: #f4f7f0;
+    padding: 0.4rem 1.4rem; border-radius: 99px;
+    font-weight: 700; z-index: 10;
+}
+
+.order-btn {
+    width: 100%; padding: 0.9rem;
+    background: #4a634e; color: #f4f7f0;
+    border-radius: 99px; font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+/* Animasi Tombol */
+.btn-clicked { transform: scale(0.92); }
+.btn-success { background-color: #2d4031 !important; }
+
+/* Styling Notifikasi (Toast) */
+.toast {
+    background: #2d4031;
+    color: #f4f7f0;
+    padding: 12px 24px;
+    border-radius: 50px;
+    font-weight: 600;
+    box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    animation: slideIn 0.5s ease forwards, fadeOut 0.5s ease 2.5s forwards;
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeOut {
+    to { opacity: 0; transform: translateY(-20px); }
+}
+
+
+
+/* === TESTIMONIAL CSS (Tempel di style.css kamu) === */
+
+.testimonial-card {
+    background: #f4f7f0; /* Off-white kehijauan sesuai gambar Jelu */
+    padding: 3rem;
+    border-radius: 2.5rem; /* Corner sangat bulat */
+    border: 1px solid rgba(74, 99, 78, 0.1);
+    position: relative;
+    overflow: hidden;
+    transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.testimonial-card:hover {
+    transform: translateY(-15px) scale(1.02);
+    box-shadow: 0 30px 60px -15px rgba(45, 64, 49, 0.12);
+    background: #ffffff;
+}
+
+/* Dekorasi Tanda Kutip Besar */
+.quote-mark {
+    position: absolute;
+    top: -20px;
+    left: 20px;
+    font-size: 15rem;
+    color: #4a634e;
+    font-family: serif; /* Gunakan serif agar terlihat klasik */
+    opacity: 0.1;
+    z-index: 1;
+    line-height: 1;
+}
+
+/* Kartu Unggulan (Tengah) */
+.featured-testi {
+    background: #ffffff;
+    box-shadow: 0 20px 40px rgba(45, 64, 49, 0.08);
+    border: 2px solid rgba(74, 99, 78, 0.2);
+    transform: scale(1.05);
+}
+
+.featured-testi:hover {
+    transform: translateY(-15px) scale(1.07);
+}
+
+/* Warna untuk star rating (bintang) */
+#testimonials .text-\[\#f6ad55\] {
+    color: #f6ad55 !important;
+}
+
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.feature-card {
+    /* Warna latar krem hijau pucat sesuai gambar */
+    background-color: #EAF2E1;
+    padding: 2.5rem;
+    /* Membuat sudut sangat bulat */
+    border-radius: 50px;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05);
+}
+
+.icon-container {
+    background-color: white;
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2rem;
+    border: 1px solid #d1d9c8;
+}
+
+.card-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: #1a2e1a;
+    margin-bottom: 1rem;
+}
+
+.card-text {
+    font-size: 0.875rem;
+    color: #4a5d4a;
+    line-height: 1.6;
+    margin-bottom: 2.5rem;
+    text-align: justify;
+}
+
+.card-footer {
+    margin-top: auto;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(26, 46, 26, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    color: #1a2e1a;
+    font-weight: 500;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.arrow {
+    font-size: 0.7rem;
+    color: #7a8d7a;
+}
+
+
+
+/* Efek Lengkungan Footer (Concave Up) */
+.footer-curve {
+    position: absolute;
+    top: -50px;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background-color: #EAF2E1;
+    /* Membuat lengkungan ke dalam menggunakan border radius */
+    border-radius: 100% 100% 0 0 / 100% 100% 0 0;
+    transform: scaleX(1.5); /* Membuat lengkungan lebih landai */
+    z-index: -1;
+}
+
+/* Penyesuaian agar smooth */
+footer a {
+    transition: all 0.2s ease;
+}
+
+footer h4 {
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+}
+
+
+
+/* Reset Margin dan Padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Quicksand', sans-serif;
+}
+
+/* Navbar Utama */
+.navbar {
+    width: 100%;
+    background-color: #e2e8da; /* Warna sage green sesuai gambar */
+    padding: 15px 50px;
+    position: fixed; /* Membuat navbar tetap di posisi atas saat scroll */
+    top: 0;
+    left: 0;
+    z-index: 9999; /* Memastikan navbar berada paling depan */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); /* Efek bayangan halus */
+}
+
+/* Container di dalam Navbar */
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo Jelu */
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1e4d2b; /* Hijau tua */
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.logo .dot {
+    width: 15px;
+    height: 15px;
+    background-color: #f7941d; /* Titik oranye sesuai gambar */
+    border-radius: 50%;
+    display: inline-block;
+}
+
+/* Menu Link */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #1e4d2b;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #f7941d; /* Warna berubah saat kursor diarahkan */
+}
+
+/* Tombol Book Now */
+.btn-book {
+    background-color: #1e4d2b;
+    color: #ffffff;
+    padding: 10px 25px;
+    border-radius: 50px; /* Membuat tombol sangat lonjong */
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+.btn-book:hover {
+    background-color: #14351d;
+    transform: scale(1.05);
+}
+
+
+
+/* Gaya untuk kotak notifikasi */
+.toast {
+    background: #2d4031; /* Hijau gelap agar kontras dengan background sage */
+    color: #f4f7f0;
+    padding: 12px 24px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    pointer-events: auto; /* Agar bisa diklik jika perlu */
+    z-index: 9999 !important; /* WAJIB: Supaya menang lawan navbar */
+    animation: toast-in 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+@keyframes toast-in {
+    from {
+        opacity: 0;
+        transform: translateY(-20px) scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+
+.social-vertical {
+    display: flex;
+    flex-direction: column; /* Berderet ke bawah */
+    gap: 10px;               /* Jarak antar ikon */
+    width: fit-content;
+    align-items: flex-start; /* Memastikan semua sejajar rata kiri */
+}
+
+.s-icon {
+    width: 40px;
+    height: 40px;
+    background: #ffffff;
+    border-radius: 50%;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(0,0,0,0.02);
+}
+
+.s-icon i {
+    color: #4a634e !important;
+    font-size: 1.1rem;
+    line-height: 1 !important;
+    display: block;
+}
+
+/* EFEK HOVER */
+.s-icon:hover {
+    background: #2d4031;
+    transform: scale(1.1);
+    box-shadow: 0 6px 15px rgba(45, 64, 49, 0.2);
+}
+
+.s-icon:hover i {
+    color: #ffffff !important;
+}
